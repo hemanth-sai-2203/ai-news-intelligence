@@ -34,3 +34,4 @@ A real-time AI-powered news intelligence dashboard using NLP, sentiment analysis
 
 ## Deployment
 This project is ready to be deployed on Streamlit Community Cloud or Render.
+author :- hemanth sai machi reddy
